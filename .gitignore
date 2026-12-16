@@ -1,0 +1,35 @@
+# .NET / Desktop build artifacts
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# Local data and caches
+*.db
+*.sqlite
+*.log
+
+# Secrets and local config
+*.local
+appsettings.Development.json
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+```
+
+---
+
+#### 3. Паралельна розробка та стратегія розгалуження
+
+Застосовано *Feature Branch Workflow*: кожен учасник створив власну гілку за шаблоном `feature/[коротке_ім’я_задачі]`, виконав 2–3 змістовні коміти з повідомленнями англійською мовою та надіслав гілку у віддалений репозиторій. Приклад послідовності команд:
+
+```bash
+git clone https://github.com/<owner>/FinWise.git
+git checkout -b feature/transactions-storage
+git add .
+git commit -m "Add local SQLite schema for accounts, categories, and transactions"
+git commit -m "Implement transaction repository and CRUD operations"
+git push -u origin feature/transactions-storage

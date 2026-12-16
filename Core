@@ -1,0 +1,1 @@
+Add local SQLite schema for accounts, categories, and transactions; Implement transaction repository and CRUD operations; Add input validation for amounts and dates
